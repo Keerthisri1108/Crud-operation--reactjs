@@ -1,0 +1,14 @@
+{
+    "employees":[
+        {
+            "fname":"Ankur",
+            "email":"ankur@gmail.com",
+            "id":"1"
+        },
+         {
+            "fname":"Keerthi",
+            "email":"keerthi@gmail.com",
+            "id":"2"
+        }
+    ]
+}
